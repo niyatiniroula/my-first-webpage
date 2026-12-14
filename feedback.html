@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+<body>
+    <h1>Feedback Form</h1>
+
+    <form>
+        <h3>Basic Information</h3>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name"
+               minlength="3" maxlength="50" required>
+        <br><br>
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+        <h3>Rating</h3>
+        <input type="radio" id="very-satisfied" name="rating" value="very-satisfied" required>
+        <label for="very-satisfied">Very Satisfied</label><br>
+        <input type="radio" id="satisfied" name="rating" value="satisfied">
+        <label for="satisfied">Satisfied</label><br>
+        <input type="radio" id="neutral" name="rating" value="neutral">
+        <label for="neutral">Neutral</label><br>
+        <input type="radio" id="unsatisfied" name="rating" value="unsatisfied">
+        <label for="unsatisfied">Unsatisfied</label>
+
+        <h3>Interests</h3>
+        <input type="checkbox" id="web" name="interests" value="web">
+        <label for="web">Web Development</label><br>
+        <input type="checkbox" id="mobile" name="interests" value="mobile">
+        <label for="mobile">Mobile Development</label><br>
+        <input type="checkbox" id="ai" name="interests" value="ai-ml">
+        <label for="ai">AI &amp; Machine Learning</label>
+
+        <h3>Country</h3>
+        <label for="country">Select your country:</label>
+        <select id="country" name="country" required>
+            <option value="">-- Select --</option>
+            <option value="nepal">Nepal</option>
+            <option value="india">India</option>
+            <option value="usa">United States</option>
+        </select>
+
+        <h3>Feedback Message</h3>
+        <label for="message">Write your feedback here</label><br>
+        <textarea id="message" name="message" rows="5" cols="40" placeholder="Type your feedback..."
+                  minlength="10" maxlength="500" required></textarea>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p><a href="index.html">Home</a></p>
+</body>
+</html>
